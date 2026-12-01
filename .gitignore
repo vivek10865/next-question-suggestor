@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+data/processed/*
+!data/processed/.gitkeep
+
+# Race guides downloaded for testing (large, third-party); keep the two small sample PDFs
+data/uploads/*.pdf
+!data/uploads/ironman_70_3_training_plan.pdf
+!data/uploads/ironman_training_routine.pdf

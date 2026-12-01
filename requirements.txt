@@ -1,0 +1,10 @@
+pymupdf
+python-docx>=1.1
+numpy
+python-dotenv
+google-genai
+rank-bm25
+groq
+truststore
+fastapi
+uvicorn
